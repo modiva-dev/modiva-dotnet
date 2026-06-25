@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+    <!-- NuGet package metadata -->
+    <PackageId>Modiva</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Modiva</Authors>
+    <Company>Modiva</Company>
+    <Product>Modiva .NET SDK</Product>
+    <Description>Official .NET SDK for the Modiva API — one typed client for 94 social &amp; ads integrations, with auth, retries, pagination, idempotency and webhook verification handled for you.</Description>
+    <PackageTags>modiva;social-media;api;sdk;integrations;webhooks</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://modiva.ai</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/modiva-ai/modiva-dotnet.git</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) Modiva 2026</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- In your own app this becomes: <PackageReference Include="Modiva" Version="0.1.0" /> -->
+    <ProjectReference Include="../../src/Modiva/Modiva.csproj" />
+  </ItemGroup>
+
+</Project>

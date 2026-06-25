@@ -1,0 +1,40 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+*.nupkg
+*.snupkg
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+[Cc]overage/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Rider
+*.sln.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nuget.props
+*.nuget.targets
+.nuget/
+packages/
+
+# Local env
+.env
