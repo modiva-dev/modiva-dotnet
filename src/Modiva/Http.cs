@@ -48,7 +48,7 @@ internal sealed class HttpTransport : IDisposable
 
         var rawBase = options.BaseUrl
             ?? Environment.GetEnvironmentVariable("MODIVA_BASE_URL")
-            ?? "https://api.modiva.ai";
+            ?? "https://modiva.ai/api/sdk";
         _baseUri = new Uri(rawBase.TrimEnd('/') + "/api/v1/");
 
         _maxRetries = Math.Max(0, options.MaxRetries);

@@ -16,7 +16,7 @@ public sealed class ModivaOptions
     /// <summary>
     /// Base URL of the API, without the version prefix. When null, the client
     /// reads <c>MODIVA_BASE_URL</c> and otherwise defaults to
-    /// <c>https://api.modiva.ai</c>. The versioned <c>/api/v1</c> prefix is
+    /// <c>https://modiva.ai/api/sdk</c>. The versioned <c>/api/v1</c> prefix is
     /// always appended automatically.
     /// </summary>
     public string? BaseUrl { get; set; }

@@ -17,7 +17,7 @@ dotnet add package Modiva
 
 The client needs an API key (an MCP key or an OAuth 2.1 access token). Pass it
 explicitly or set the `MODIVA_API_KEY` environment variable. The base URL
-defaults to `https://api.modiva.ai` and can be overridden via the
+defaults to `https://modiva.ai/api/sdk` and can be overridden via the
 `MODIVA_BASE_URL` environment variable or `ModivaOptions.BaseUrl`.
 
 ```csharp
